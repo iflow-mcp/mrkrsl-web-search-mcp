@@ -1,12 +1,12 @@
 {
-  "name": "web-search-mcp-server",
+  "name": "@iflow-mcp/mrkrsl-web-search-mcp-server",
   "version": "0.3.1",
   "description": "MCP server for web search with full page content extraction, search summaries, and single page content extraction",
   "license": "MIT",
   "type": "module",
   "main": "./dist/index.js",
   "bin": {
-    "web-search-mcp": "./dist/index.js"
+    "iflow-mcp-mrkrsl-web-search-mcp-server": "./dist/index.js"
   },
   "scripts": {
     "build": "tsc && echo '✅ TypeScript compilation complete: dist/index.js'",
